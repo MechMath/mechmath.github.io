@@ -1,19 +1,20 @@
 ---
 layout: default
 title: MechMath Systems
-description: Explore MechMath research systems, specialized provers, benchmarks, and formal verification tools.
+description: Explore MechMath research systems, specialized provers, cryptography, benchmarks, and formal verification tools.
 permalink: /systems/
 body_class: systems-page
 ---
 
 <header class="systems-page-header">
   <h1>MechMath Systems</h1>
-  <p class="systems-page-header__summary">MechMath develops research systems, specialized provers, benchmarks, and formal verification tools for trustworthy mathematical discovery.</p>
+  <p class="systems-page-header__summary">MechMath develops AI systems for mathematical discovery, theorem proving, and cryptanalysis, along with benchmarks and tools for formal verification.</p>
   <nav class="systems-index" aria-label="Systems categories">
     <p class="systems-index__label">Explore by category</p>
     <ul>
       <li><a href="#mechmath-agent-team">MechMath Agent Team</a></li>
       <li><a href="#specialized-proving-systems">Specialized Proving Systems</a></li>
+      <li><a href="#cryptography">Cryptography</a></li>
       <li><a href="#benchmarks">Benchmarks</a></li>
       <li><a href="#formal-verification-tools">Formal Verification Tools</a></li>
     </ul>
@@ -69,6 +70,22 @@ body_class: systems-page
       <p class="systems-entry__summary">A specialized automated theorem-proving system based on formal decomposition and iterative proof refinement.</p>
       <div class="system-feature__links">
         <a class="system-link" href="{{ '/mechmath-v1/' | relative_url }}">View system overview <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="cryptography" class="systems-section" aria-labelledby="cryptography-heading">
+  <div class="systems-section__intro">
+    <h2 id="cryptography-heading">Cryptography</h2>
+  </div>
+  <div class="systems-entry-grid systems-entry-grid--single">
+    <article class="systems-entry">
+      <h3>MechCrypto</h3>
+      <p class="systems-entry__summary">A research agent for reproducible cryptanalysis, evaluated on all 119 first-round candidates in the Next-generation Commercial Cryptographic Algorithms (NGCC) program.</p>
+      <div class="system-feature__links">
+        <a class="system-link" href="https://eprint.iacr.org/2026/3050" target="_blank" rel="noopener">Read the paper <span aria-hidden="true">→</span></a>
+        <a class="system-link" href="https://github.com/MechMath/NGCC-results" target="_blank" rel="noopener">Browse NGCC results <span aria-hidden="true">→</span></a>
       </div>
     </article>
   </div>

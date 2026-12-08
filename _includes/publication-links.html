@@ -14,11 +14,14 @@
       <span class="visually-hidden" data-citation-content>{{ publication.citation | escape }}</span>
     </button>
   {% endif %}
+  {% if publication.eprint %}
+    <a href="{{ publication.eprint }}" aria-label="Cryptology ePrint Archive">ePrint</a>
+  {% endif %}
   {% if publication.arxiv and publication.arxiv != "pending" %}
     <a href="{{ publication.arxiv }}" aria-label="arXiv">
       <img src="{{ '/assets/icons/arxiv-logo-one-color-white.svg' | relative_url }}" alt="">
     </a>
-  {% else %}
+  {% elsif publication.eprint == nil %}
     <span>arXiv pending</span>
   {% endif %}
   {% if publication.github and publication.github != "pending" %}
